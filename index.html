@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Beni Affeder misin?</title>
+    <style>
+        /* CSS buraya */
+ body {
+            background-color: #fbecec;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1 {
+            color: #d6336c;
+            font-size: 2.5em;
+        }
+
+        .buttons {
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 1.2em;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        #yes {
+            background-color: #28a745;
+            color: white;
+        }
+
+        #no {
+            background-color: #dc3545;
+            color: white;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Beni affeder misin?</h1>
+
+    <div class="buttons">
+        <button id="yes">Evet 💖</button>
+        <button id="no">Hayır 😢</button>
+    </div>
+
+    <script>
+        const noBtn = document.getElementById('no');
+        const yesBtn = document.getElementById('yes');
+
+        noBtn.addEventListener('mouseover', () => {
+            const x = Math.floor(Math.random() * 300) - 150;
+            const y = Math.floor(Math.random() * 300) - 150;
+            noBtn.style.transform = `translate(${x}px, ${y}px)`;
+        });
+
+        yesBtn.addEventListener('click', () => {
+            document.body.innerHTML = "<h1>Yaaa seni çok seviyorum! 💖😊</h1>";
+        });
+    </script>
+
+</body>
+</html>
